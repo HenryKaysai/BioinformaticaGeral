@@ -1,0 +1,19 @@
+cd /home/kaysai/Desktop/Faculdade/bioinformatica-geral-ufrgs/tarefa-4
+close all
+set bgColor white
+lighting soft
+graphics silhouettes true width 1.5
+windowsize 1340 800
+open 1mi3
+delete ~/A
+delete solvent
+hide atoms
+show cartoon
+show /A:1350 atoms
+style /A:1350 stick
+size /A:1350 stickRadius 0.25
+color /A gray(200)
+color /A:1350 byhetero
+color /A:1350@C* gold
+view
+save figures/F1_fold_global.png width 2400 supersample 3

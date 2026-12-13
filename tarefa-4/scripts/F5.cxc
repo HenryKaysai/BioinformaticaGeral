@@ -1,0 +1,19 @@
+cd /home/kaysai/Desktop/Faculdade/bioinformatica-geral-ufrgs/tarefa-4
+close all
+set bgColor white
+lighting soft
+graphics silhouettes true width 1.5
+open prep/1mi3_receptorH.pdb
+open prep/1mi3_ligand.sdf
+open docking/out/vina_flex_seed2.sdf
+info models
+hide #1 atoms
+show #1 cartoon
+transparency 80 target c
+hide #3.2-99 models
+style #2,3.1 stick
+show #3.1 atoms
+color #2 gold
+color #3.1 cyan
+view #2,3.1 pad 0.15
+save figures/F5_redocking_ok.png width 2400 supersample 3

@@ -1,0 +1,22 @@
+cd /home/kaysai/Desktop/Faculdade/bioinformatica-geral-ufrgs/tarefa-4
+close all
+set bgColor white
+lighting soft
+graphics silhouettes true width 1.5
+open 1mi3
+delete ~/A
+delete solvent
+hide atoms
+hide cartoons
+show /A:1350 atoms
+style /A:1350 stick
+size /A:1350 stickRadius 0.3
+color /A:1350 byhetero
+color /A:1350@C* gold
+surface /A & protein
+color /A & protein gray(180) target s
+transparency 88 target s
+clip off
+view
+save figures/F3_sitio_fechado.png width 2400 supersample 3
+measure buriedarea /A:1350 withAtoms2 /A & protein

@@ -1,0 +1,23 @@
+cd /home/kaysai/Desktop/Faculdade/bioinformatica-geral-ufrgs/tarefa-4
+close all
+set bgColor white
+lighting soft
+graphics silhouettes true width 1.5
+open 1mi3
+delete ~/A
+delete solvent
+hide atoms
+show /A:1350 atoms
+style /A:1350 stick
+color /A:1350 byhetero
+color /A:1350@C* gold
+show /A:227,276,274 atoms
+style /A:227,276,274 stick
+color /A:227,276,274 byhetero
+label /A:227,276,274 residues text "{0.name}{0.number}"
+label size 36
+hbonds /A:227,276 restrict /A:1350 reveal true color magenta dashes 6 showDist true
+windowsize 1340 800
+view matrix camera -0.58301,-0.34787,-0.73423,75.913,0.58261,-0.80886,-0.079384,1.2174,-0.56627,-0.47405,0.67425,43.88
+clip off
+save figures/F4_glu227_especificidade.png width 2400 supersample 3

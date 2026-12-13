@@ -1,0 +1,30 @@
+cd /home/kaysai/Desktop/Faculdade/bioinformatica-geral-ufrgs/tarefa-4
+close all
+set bgColor white
+lighting soft
+graphics silhouettes true width 1.5
+lighting depthCue false
+open 1mi3
+delete ~/A
+delete solvent
+hide atoms
+show cartoon
+transparency 70 target c
+show /A:1350 atoms
+style /A:1350 stick
+color /A:1350 byhetero
+color /A:1350@C* gold
+show /A:47,52,81,114,227,276,284 atoms
+style /A:47,52,81,114,227,276,284 stick
+color /A:47,52,81,114 byhetero
+color /A:47,52,81,114@C* dodger blue
+color /A:227,276,284 byhetero
+color /A:227,276,284@C* tomato
+label /A:47,52,81,114,227,276,284 residues text "{0.name}{0.number}"
+label size 32
+label /A:227 residues text "{0.name}{0.number}" offset 1,-1.8,0
+label /A:276 residues text "{0.name}{0.number}" offset -4.5,1.5,0
+hbonds /A:1350 restrict cross reveal false color magenta dashes 6
+transparency 70 target c
+view /A:1350 | /A:47,52,81,114,227,276,284 pad 0.2
+save figures/F2_sitio_subsitios.png width 2400 supersample 3
